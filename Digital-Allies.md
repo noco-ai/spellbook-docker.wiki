@@ -50,8 +50,8 @@ This document outlines the user interface for configuring a character within the
 - [ ] **Model Routing Enabled:** Toggle to enable or disable model routing.
 - [ ] **Pin Manually Selected Functions:** Toggle to pin functions manually.
 - [ ] **Pin Manually Selected Models:** Toggle to pin models manually.
-- [x] **Auto submit microphone input:** Automatically submit input captured from the microphone.
-- [x] **Use TTS to vocalize model response:** Use text-to-speech for the model's responses.
+- [ ] **Auto submit microphone input:** Automatically submit input captured from the microphone.
+- [ ] **Use TTS to vocalize model response:** Use text-to-speech for the model's responses.
 - [ ] **Switch allies on wake word detection:** Change allies when their wake word is detected.
 
 ## Character and Location Images Section
