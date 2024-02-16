@@ -2,12 +2,12 @@ Requirements: ExLlama is required for routing to work. For a real-time experienc
 
 The AI assistant application leverages large language models like Llama to engage in dynamic and contextually rich conversations. Users can ask questions, seek information, or request the model to perform text-based tasks such as writing, editing, or brainstorming ideas. The model can comprehend the input query and generate responses in natural language, making the interaction smooth and user-friendly. In addition to accessing LLMs, the primary advantage of using Spell Book over a vanilla LLM chat client is its function calling and model routing abilities. To take advantage of these, two models are required to be running: **Llama 7B (ExLlama)** and **T5 Large v2**. These two models are used in conjunction with two Loras to provide the function calling services for Spell Book.
 
-**Step #1: Download Models**  
+### Download Models
 Models can be downloaded via the UI on each backend server that is running. Start by navigating to Servers > golem-xxxxxx > Available Skills > Embedding. You will need to download both T5 Large v2 and Llama 7B (ExLlama) for routing to work; they are highlighted by the UI to make them easier to find. T5 is found under embeddings, and Llama 7B is found under Language Models. Download any other models you are interested in using; if you do not see the model you want to use, it can be added with the Custom Skill button.  
 ![install-1](https://github.com/noco-ai/spellbook-docker/assets/150073152/58dd7183-ec61-420f-ac47-4f9fe22920bb)
 
 
-**Step #2: Run Models**  
+### Run Models
 Once the models have finished downloading, they will appear in the Servers > golem-xxxxxx > Installed Skills area. They can be run by clicking on the icon on the far right that looks like a computer screen.  
 ![install-2](https://github.com/noco-ai/spellbook-docker/assets/150073152/f11d2f35-c9f4-4fde-ab60-b500b6325e29)
 
