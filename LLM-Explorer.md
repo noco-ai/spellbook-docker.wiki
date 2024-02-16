@@ -5,7 +5,7 @@ The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sand
 ## Generation Settings / System Message
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/b36a9b12-88c7-44f8-87ce-32d339624b5b)
 
-- **System Message:** System message to send to the LLM model. This is formatted and prepended to the input/output examples and sent to the models.
+- **System Message:** Defines the system message to send to the LLM model(s). This is formatted and prepended to the input/output examples.
 - **Top K:** Adjust the top K parameter (default is 50).
 - **Top P:** Adjust the top P parameter (default is 0.9).
 - **Min P:** Adjust the minimum P parameter (default is 0.05).
