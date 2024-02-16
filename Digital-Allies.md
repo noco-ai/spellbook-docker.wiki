@@ -47,6 +47,7 @@ This document outlines the user interface for configuring a character within the
 - [ ] **Switch allies on wake word detection:** Change allies when their wake word is detected.
 
 ## Generation Settings Section
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/788ea1b2-dcc1-4489-9625-4b3d88588fd8)
 
 - **Top K:** Adjust the top K parameter (default is 50).
 - **Top P:** Adjust the top P parameter (default is 0.9).
