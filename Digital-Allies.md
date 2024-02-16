@@ -64,6 +64,8 @@ This document outlines the user interface for configuring a character within the
 - **Character Image:** Select or upload images representing the character.
 - **Location Image:** Select or upload images representing the character's location.
 
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/14664ec8-7d60-4e79-a8bf-b7131c0e4c7e)
+
 ## Conversation Tone Section
 
 - **Description:** Define the tone of the conversation by providing example user/assistant pairs.
