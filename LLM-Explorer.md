@@ -29,6 +29,17 @@ The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sand
 - **#6 Model name** The name of the model producing the completion tokens.
 
 - **#7 Token stats** Stats on how long each token took and other totals.
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/52f08d66-ed5d-41a4-b2b6-c6c7f888d203)
+
+- **#1 Input Example** Example input data to feed the model.
+
+- **#2 Output Example** Expected output from the model.
+
+- **#3 Exclude Example** Do not pass the input and output example to the model. This is useful for storing validation pairs.
+
+- **#4 Copy to Input** Copies the example input to the input box, again useful for testing validation pairs on new models.
+
 ### Exclude Example / Copy to Input
 When this checkbox is selected the input/output example is not sent to the model. This combined with the Copy to Output allows for saving validation examples for testing new models.
 
