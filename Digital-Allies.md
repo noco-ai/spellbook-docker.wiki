@@ -9,7 +9,7 @@ This document outlines the user interface for configuring a character within the
 
 ### Name
 - **Field:** Name
-- **Description:** Enter the name of the character. Default is "Dorothy."
+- **Description:** Enter the name of the character.
 
 ### Tag Line
 - **Field:** Tag Line
