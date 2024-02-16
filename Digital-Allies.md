@@ -6,6 +6,7 @@
 This document outlines the user interface for configuring a character within the AI Assistant platform. The character, named "Dorothy," can be customized with various settings and attributes.
 
 ## Character Information Section
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/b7cd2220-6bea-4501-8dec-e65ee2a747ef)
 
 ### Name
 - **Field:** Name
@@ -35,15 +36,6 @@ This document outlines the user interface for configuring a character within the
 - **Field:** Sort Order
 - **Description:** Determines the order in which the character appears in lists. Default order is 0.
 
-## Generation Settings Section
-
-- **Top K:** Adjust the top K parameter (default is 50).
-- **Top P:** Adjust the top P parameter (default is 0.9).
-- **Min P:** Adjust the minimum P parameter (default is 0.05).
-- **Temperature:** Adjust the temperature setting (default is 1).
-- **Mirostat:** Turn the mirostat setting on or off (default is off).
-- **Seed:** Set the seed for generation. Default is -1 (random).
-
 ## Conversation Settings Section
 
 - [ ] **Function Calling Enabled:** Toggle to enable or disable function calling.
@@ -53,6 +45,15 @@ This document outlines the user interface for configuring a character within the
 - [ ] **Auto submit microphone input:** Automatically submit input captured from the microphone.
 - [ ] **Use TTS to vocalize model response:** Use text-to-speech for the model's responses.
 - [ ] **Switch allies on wake word detection:** Change allies when their wake word is detected.
+
+## Generation Settings Section
+
+- **Top K:** Adjust the top K parameter (default is 50).
+- **Top P:** Adjust the top P parameter (default is 0.9).
+- **Min P:** Adjust the minimum P parameter (default is 0.05).
+- **Temperature:** Adjust the temperature setting (default is 1).
+- **Mirostat:** Turn the mirostat setting on or off (default is off).
+- **Seed:** Set the seed for generation. Default is -1 (random).
 
 ## Character and Location Images Section
 
