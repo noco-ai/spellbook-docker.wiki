@@ -36,6 +36,6 @@ The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sand
 
 - **#2 Output Example** Expected output from the model.
 
-- **#3 Copy to Input** Copies the example input to the input box, again useful for testing validation pairs on new models.
+- **#3 Copy to Input** Copies the example input to the input box, useful for testing validation pairs on new models.
 
 - **#4 Exclude Example** Do not pass the input and output example to the model. This is useful for storing validation pairs.
