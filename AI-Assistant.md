@@ -32,8 +32,6 @@ You can also control the number of past messages that are sent to the language m
 ### Chat Ability and Skill Pinning
 
 The Chat Ability and Skill pinning is functionality that allows the user to extend the definitions for routing. When pinning is enabled and a manual route is selected with an emoji, the function calling system will save the definition of the guessed function or knowledge domain to the database. Future similar chat requests will automatically be routed based on these extended definitions, making the function calling features work better with more use and manually selecting routes.  
-![install-3](https://github.com/noco-ai/spellbook-docker/assets/150073152/d9b8cc18-94ef-4382-a726-e235abd177be)
-
 
 # Regeneration
 
