@@ -1,12 +1,19 @@
-# Chat
+# Chat Sandbox
 The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sandbox for writing zero and multi-shot prompts for use in agents.
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/ad23789b-9dee-4c59-8df8-8ead0690a712)
 
+## Generation Settings / System Message
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/b36a9b12-88c7-44f8-87ce-32d339624b5b)
 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/651f807f-f5f7-4bef-90de-0fb677e9e570)
-The chat interface can be used for zero shot testing models. 
+- **System Message:** System message to send to the LLM model. This is formatted and prepended to the input/output examples and sent to the models.
+- **Top K:** Adjust the top K parameter (default is 50).
+- **Top P:** Adjust the top P parameter (default is 0.9).
+- **Min P:** Adjust the minimum P parameter (default is 0.05).
+- **Temperature:** Adjust the temperature setting (default is 1).
+- **Mirostat:** Turn the mirostat setting on or off (default is off).
+- **Seed:** Set the seed for generation. Default is -1 (random).
 
-## Features
+### Features
 
 ### Zero-shot
 
