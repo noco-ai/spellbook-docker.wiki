@@ -44,7 +44,7 @@ The Chat Ability and Skill pinning is functionality that allows the user to exte
 ![install-3](https://github.com/noco-ai/spellbook-docker/assets/150073152/d9b8cc18-94ef-4382-a726-e235abd177be)
 
 
-## Custom Skills/Models
+# Custom Skills/Models
 
 You can define your own models to be used by the various chat abilities on the [Servers](/#/servers) page. Click on the Add Skill button. The most important fields are explained below. For the most part, you can copy and paste an existing definition and change a few key fields.  
 ![install-6](https://github.com/noco-ai/spellbook-docker/assets/150073152/ac637ad6-dec8-47ef-9d36-0c949e60cbb5)
