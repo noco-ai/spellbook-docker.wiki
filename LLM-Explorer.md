@@ -13,15 +13,18 @@ The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sand
 - **Mirostat:** Turn the mirostat setting on or off (default is off).
 - **Seed:** Set the seed for generation. Default is -1 (random).
 
-### Features
+## Features
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/341052de-8116-46a9-99c8-95f0ec159bbb)
 
-### Zero-shot
+- **Mult-shot examples #1** The plus and minus button in the lower left-hand corner allow for the addition and removal of input/output example pairs to feed into the model(s).
 
-### Multi-shot
-The plus and minus button in the lower left-hand corner allow for the addition and removal of input/output example pairs to feed into the model(s).
+- **Completion tokens #2** Max number of completion tokens
 
-### Test Multiple Models at Once
-Test local models side by side, or against OpenAI APIs.
+- **Number of Generations #3** Number of generations per model
+
+- **Models Selections #4** Multi-select list of models to test
+
+- **Copy to Clipboard #5** Copy the output to the clipboard.
 
 ### Exclude Example / Copy to Input
 When this checkbox is selected the input/output example is not sent to the model. This combined with the Copy to Output allows for saving validation examples for testing new models.
