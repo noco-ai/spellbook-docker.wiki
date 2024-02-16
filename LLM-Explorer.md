@@ -14,7 +14,7 @@ The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sand
 - **Seed:** Set the seed for generation. Default is -1 (random).
 
 ## Features
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/341052de-8116-46a9-99c8-95f0ec159bbb)
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/07917ae1-2492-4e5e-bfbf-c52bf0488204)
 
 - **#1 Add/Remove input examples** The plus and minus button in the lower left-hand corner allow for the addition and removal of input/output example pairs to feed into the model(s).
 
@@ -24,8 +24,11 @@ The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sand
 
 - **#4 Model(s) Selector** Multi-select list of models to test
 
-- **#5 Copy to Clipboard** Copy the output to the clipboard.
+- **#5 Copy to Clipboard** Copies the output to the clipboard.
 
+- **#6 Model name** The name of the model producing the completion tokens.
+
+- **#7 Token stats** Stats on how long each token took and other totals.
 ### Exclude Example / Copy to Input
 When this checkbox is selected the input/output example is not sent to the model. This combined with the Copy to Output allows for saving validation examples for testing new models.
 
