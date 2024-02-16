@@ -1,6 +1,9 @@
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/5fe30ff4-5ace-4e31-ae35-b825c88f56cb)
+# Digital Allies Selector
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/00c082ec-92e1-46e4-882a-4ebbf646e27b)
 
 # Digital Allies Configuration
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/5fe30ff4-5ace-4e31-ae35-b825c88f56cb)
 
 ## Overview
 This document outlines the user interface for configuring a character within the AI Assistant platform. The character, named "Dorothy," can be customized with various settings and attributes.
