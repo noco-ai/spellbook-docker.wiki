@@ -36,12 +36,6 @@ The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sand
 
 - **#2 Output Example** Expected output from the model.
 
-- **#3 Exclude Example** Do not pass the input and output example to the model. This is useful for storing validation pairs.
+- **#3 Copy to Input** Copies the example input to the input box, again useful for testing validation pairs on new models.
 
-- **#4 Copy to Input** Copies the example input to the input box, again useful for testing validation pairs on new models.
-
-### Exclude Example / Copy to Input
-When this checkbox is selected the input/output example is not sent to the model. This combined with the Copy to Output allows for saving validation examples for testing new models.
-
-### Token per Second and Count Totals
-Each model that creates a generation will output how fast it did so and it's input and completion token count.
+- **#4 Exclude Example** Do not pass the input and output example to the model. This is useful for storing validation pairs.
