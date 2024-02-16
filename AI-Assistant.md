@@ -3,9 +3,37 @@ The AI assistant application leverages large language models like Llama to engag
 # Conversation Settings
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/25eca589-a0d9-4079-a79e-39ec7853a072)
 
-# Function Shortcuts
+## Shortcuts
 
-# Model Shortcuts
+Shortcuts allow you to access chat abilities and language models when automatic routing is not sending the request to the correct model or chat ability. Shortcuts are emojis that are prepended to a chat request. There are also several pre-defined shortcuts to control the context that is sent to the model. If function and skill pinning are turned on, manual selection also extends the routing definitions, so similar requests will be routed to the chat ability or language model automatically. Below are some examples of how to use shortcuts.
+
+### Chat Ability Shortcuts
+
+Each chat ability can be accessed with the shortcut emoji that appears at the beginning of its definition. This emoji also appears below the selected skill icon in the chat session.
+
+**Example:** 🌞 What is the current temp in Chicago?  
+![install-5](https://github.com/noco-ai/spellbook-docker/assets/150073152/a7ef6b68-bbdd-40dc-8fce-16489a1b83c6)
+
+### Skill Shortcuts
+
+You can also access language models with a shortcut. The emoji that represents which language model a request can be sent to is found at the beginning of its name in the Online Skills section of the [Servers](/#/servers) configuration. This emoji is also output in the chat session in the left-hand column under the circular icon.
+
+**Example:** ⚡ How do I open port 9000 on a Linux box?  
+![install-4](https://github.com/noco-ai/spellbook-docker/assets/150073152/303fa3a7-06ae-4320-ab0a-6dc25e225d89)
+
+
+### Context Limit Shortcuts
+
+You can also control the number of past messages that are sent to the language model by using the 👉 and 👆 emojis. This is useful if only a small part of the conversation is relevant to the next chat round and you are trying to save money on API calls to OpenAI. In the two examples below, the first will send only the one message to GPT-4. The second example sends the last 5 user/assistant responses to GPT-3.5.
+
+**Example:** 👉✨ What is wrong with this code block?  
+**Example:** 👆5️⃣⚡ Summarize our conversation so far.
+
+### Chat Ability and Skill Pinning
+
+The Chat Ability and Skill pinning is functionality that allows the user to extend the definitions for routing. When pinning is enabled and a manual route is selected with an emoji, the function calling system will save the definition of the guessed function or knowledge domain to the database. Future similar chat requests will automatically be routed based on these extended definitions, making the function calling features work better with more use and manually selecting routes.  
+![install-3](https://github.com/noco-ai/spellbook-docker/assets/150073152/d9b8cc18-94ef-4382-a726-e235abd177be)
+
 
 # Regeneration
 
