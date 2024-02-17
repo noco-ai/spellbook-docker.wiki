@@ -35,4 +35,11 @@ To edit an existing user's details:
 # Editing a group
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/1ce99d8b-f2f4-4b37-b9cc-499c0e3dad32)
 
+## Applications
+Application access is controlled on a user group level. If a user is assigned to multiple groups it will have access to all applications defined in each group.
 
+## Chat Abilities
+Chat Abilities are also controlled on a user group level. If a user is assigned to multiple groups it will have access to all chat abilities defined in each group.
+
+## Skills
+Skills are AI models that a user group has access to. Models/skills are selected on an induvial basis.
