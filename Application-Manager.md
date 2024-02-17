@@ -12,4 +12,8 @@ Chat Abilities can also be enabled and disabled at a global level by any adminis
 - **#2 Install Ability** Enabled the chat ability and makes it visible in the UI.
 
 # Configuring Applications and Chat Abilities
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/17bbd52e-6598-46e1-802c-47ac0535a461)
+Applications and Chat Abilities that have default values or configuration data are accessible via the main menu under the Chat Abilities and Applications under Settings. The configuration dialog box is accessed with a button in the upper righthand corner of the chat ability or application information card. If no button is present, then not configuration options are present.
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/a1e0e63c-d37e-4ba5-8a6c-ac6fb663c645)
+- **#1 Uninstall Ability** Remove the  chat ability and makes it not visible in the UI.
+- **#2 Install Ability** Enabled the chat ability and makes it visible in the UI.
