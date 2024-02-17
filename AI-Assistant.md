@@ -16,6 +16,8 @@ You can interact with the AI assistant with your microphone if one is detected a
 Once 2 seconds of silence is detected or you press the stop button the audio data will be submitted to the server for processing.
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/947c99d8-85f7-453b-af68-01a756b69d6d)
 
+If xTTS is running and the proper setting is selected the models response will be vocalized in short snippets and played by the speakers. If this is not desired the functionality can be disabled on a conversation on digital ally basis.
+
 # Regeneration
 Any prompt in the conversation tree can be regenerated, this is useful if a conversation starts to go off the rails and you need to backup a few steps to fix a few prompting mistakes.
 
