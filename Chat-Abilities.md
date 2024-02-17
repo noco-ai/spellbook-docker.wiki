@@ -1,4 +1,3 @@
-# Chat Abilities
 Chat abilities are functions that can be activated while interactive with the AI assistant if they are enabled and configured. The currently implemented abilities interact with loaded AI models and external APIs to bring real time information into the assistant experience.
 
 ## Bing News
