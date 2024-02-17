@@ -1,4 +1,4 @@
-# Default Username/Password
+# Default Username & Password
 The default username is **admin** and the default password is **admin**. It's recommended that you change these after setup.
 
 # User Accounts
