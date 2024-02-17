@@ -49,6 +49,7 @@ The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sand
 
 - **#3 Text Notebook** Raw text to pass to the model
 
+## Generation Settings
 - **Top K:** Adjust the top K parameter (default is 50).
 - **Top P:** Adjust the top P parameter (default is 0.9).
 - **Min P:** Adjust the minimum P parameter (default is 0.05).
