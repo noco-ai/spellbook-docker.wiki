@@ -32,4 +32,4 @@ Click on the Add Skill button. For the most part, you can copy and paste an exis
 **Routing Key** Must be unique.  
 **Moe Domain** Definitions for model routing.  
 **Moe Function** Definitions for model routing.  
-**Model > Name** The last part of the HuggingFace URL for the model repository.
+**Model > Name** The last part of the Hugging Face URL for the model repository. For example TheBloke/Mixtral-8x7B-Instruct-v0.1-GGUF for HF URL https://huggingface.co/TheBloke/Mixtral-8x7B-Instruct-v0.1-GGUF
