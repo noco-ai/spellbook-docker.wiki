@@ -1,5 +1,5 @@
 # User Accounts
-Spell Book supports user accounts and groups that allow you define separate users, what models and application each use can access.
+Spell Book supports user accounts and groups that allow you define separate users and what models and application each user can access.
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/a9e902be-c436-4e27-bb5f-fdbced58fd36)
 - **#1 Delete User** Deletes an existing user
 - **#2 Edit User** Edit details of a user like username, password, etc
@@ -7,6 +7,23 @@ Spell Book supports user accounts and groups that allow you define separate user
 
 # Editing a User
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/e222d563-7329-4c5b-bebb-f78b9801dd97)
+
+## Add User
+To create a new user account:
+1. Navigate to the **User Details** section.
+2. Fill in the **Username**, **First Name**, **Last Name**, **Email Address**, **Password**, and **Confirm Password** fields.
+3. Set the **Is Admin** toggle if the user should have administrative privileges.
+4. Ensure the **Is Enabled** toggle is set to the on position to enable the user account immediately upon creation.
+5. Assign the user to groups by selecting the appropriate checkboxes under the **Groups** section.
+6. Click the **Save** button to create the new user account.
+
+## Edit User
+To edit an existing user's details:
+1. Select the user you wish to edit from the user list.
+2. Update the desired fields in the **User Details** section such as **Username**, **First Name**, **Last Name**, **Email Address**, and **Password**.
+3. Change the **Is Admin** status or **Is Enabled** status as required.
+4. Modify the user's group memberships under the **Groups** section if necessary.
+5. Click the **Save** button to apply the changes.
 
 # User Groups
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/302f33d7-a7bd-420f-90ec-a7d059915549)
