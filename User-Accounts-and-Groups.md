@@ -1,6 +1,6 @@
 # User Accounts
 Spell Book supports user accounts and groups that allow you define separate users, what models and application each use can access.
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/4c454639-846d-4651-8450-d163f7574afd)
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/a9e902be-c436-4e27-bb5f-fdbced58fd36)
 
 # Editing a User
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/e222d563-7329-4c5b-bebb-f78b9801dd97)
