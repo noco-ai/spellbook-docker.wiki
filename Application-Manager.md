@@ -14,6 +14,7 @@ Chat Abilities can also be enabled and disabled at a global level by any adminis
 # Configuring Applications and Chat Abilities
 Applications and Chat Abilities that have default values or configuration data are accessible via the main menu under the Chat Abilities and Applications under Settings. The configuration dialog box is accessed with a button in the upper righthand corner of the chat ability or application information card. If no button is present, then not configuration options are present.
 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/a1e0e63c-d37e-4ba5-8a6c-ac6fb663c645)
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/f0786b4e-a8d0-47cd-a5c0-2f7ee22a97ab)
+
 - **#1 Uninstall Ability** Remove the  chat ability and makes it not visible in the UI.
 - **#2 Install Ability** Enabled the chat ability and makes it visible in the UI.
