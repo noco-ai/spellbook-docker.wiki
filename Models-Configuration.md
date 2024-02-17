@@ -23,4 +23,13 @@ Under each server there is a list of **Installed Skills**. You can run as many c
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/3353c176-96e4-4a8d-a9f9-6bfc5c4da70f)
 
 # Defining a Custom Model
+Click on the Add Skill button. For the most part, you can copy and paste an existing definition and change a few key fields to point to your model on HuggingFace.
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/24460a76-fcb0-4288-881a-4ae24902ce43)
+
+![install-6](https://github.com/noco-ai/spellbook-docker/assets/150073152/ac637ad6-dec8-47ef-9d36-0c949e60cbb5)
+
+**Label** Must be unique.  
+**Routing Key** Must be unique.  
+**Moe Domain** Definitions for model routing.  
+**Moe Function** Definitions for model routing.  
+**Model > Name** The last part of the HuggingFace URL for the model repository.
