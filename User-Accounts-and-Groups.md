@@ -1,3 +1,6 @@
+# Default Username/Password
+The default username is **admin** and the default password is **admin**. It's recommended that you change these after setup.
+
 # User Accounts
 Spell Book supports user accounts and groups that allow you define separate users and what models and application each user can access.
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/a9e902be-c436-4e27-bb5f-fdbced58fd36)
