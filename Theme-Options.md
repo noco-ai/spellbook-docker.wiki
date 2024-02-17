@@ -36,6 +36,15 @@ Example of smallest text scale
 - Dim
 - Dark
 
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/d54fa817-9eb0-4b89-b249-7c61587bebe0)
+Example of Light Theme
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/3bc678b1-12f5-4588-8ef9-8768ed6eb0c9)
+Example of Dim Theme
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/5b86377a-e52d-41a6-83ff-51489fa7f4fc)
+Example of Dark Theme
+
 ### Input Style
 - Outlined
 - Filled
