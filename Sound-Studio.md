@@ -1,5 +1,5 @@
 # Text to Speech
-The text to speech UI lets experiment directly with TTS skills that are running. The UI allows for each user to store generated sound files for later review and download. Uploaded TTS file can also use ASR voice samples for voice generation.
+The text to speech UI allows you to experiment directly with TTS model that Spell Book is running. The UI allows for each user to store generated sound files for later review and download. xTTS supports using ASR voice samples for voice generation.
 
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/05a377f4-a6d2-4485-891d-80d50c6f2bd5)
 
