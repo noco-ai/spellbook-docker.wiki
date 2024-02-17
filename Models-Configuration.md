@@ -24,7 +24,9 @@ Under each server there is a list of **Installed Skills**. You can run as many c
 
 # Downloading a Model
 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/3353c176-96e4-4a8d-a9f9-6bfc5c4da70f)
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/99e695c3-367e-49b0-9a0c-4f8ae1e88497)
+- **#1 Download Skill** Downloads the model from Hugging Face, Civit.ai or GUT repository
+- **#2 Custom Skill** Opens dialog box to define a custom skill
 
 # Defining a Custom Model
 
