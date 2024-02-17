@@ -39,3 +39,19 @@ The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sand
 - **#3 Copy to Input** Copies the example input to the input box, useful for testing validation pairs on new models.
 
 - **#4 Exclude Example** Do not pass the input and output example to the model. This is useful for storing validation pairs.
+
+# Completion
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/8b96ac30-da66-421a-9283-a18b489e4aa3)
+
+- **#1 Max completion tokens** Max number of completion tokens
+
+- **#2 Test Model** Drop down selector for model to test
+
+- **#3 Text Notebook** Raw text to pass to the model
+
+- **Top K:** Adjust the top K parameter (default is 50).
+- **Top P:** Adjust the top P parameter (default is 0.9).
+- **Min P:** Adjust the minimum P parameter (default is 0.05).
+- **Temperature:** Adjust the temperature setting (default is 1).
+- **Mirostat:** Turn the mirostat setting on or off (default is off).
+- **Seed:** Set the seed for generation. Default is -1 (random).
