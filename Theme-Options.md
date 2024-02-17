@@ -1,4 +1,5 @@
 Spell Book support several colors and theme options. These options are stored for each user in local storage.
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/c861662d-780f-4146-b4b5-55643e30c8db)
 
 ## Theme Colors
