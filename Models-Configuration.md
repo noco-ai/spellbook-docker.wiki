@@ -12,6 +12,10 @@ Each server will display back information like RAM, GPU RAM, HD and other stats 
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/0766a436-9da7-4e73-a3f8-940ff23350b6)
 
 # Running a Model
+Under each server there is a list of **Installed Skills**. You can run as many copies of the model as your system ram will hold and they will all be used of tasks.
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/b04fd8f2-0dc8-40a3-9516-f452ca10c3f5)
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/ac4e76eb-52a4-4f86-bf62-b7e856c995d5)
 
 # Downloading a Model
