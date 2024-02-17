@@ -13,7 +13,18 @@ The text to speech UI allows you to experiment directly with TTS model that Spel
 - **#8 Advanced Settings** Update generation voice used for each model
 
 # Speech Recognition
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/7a31a07a-3e44-43f2-a07c-86426959a6bc)
+The ASR UI allow you to test speech recognition models, assign voice samples labels for TTS generation and more. Each user can upload files or make recording with their PC connected microphone.
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/982f9630-83f2-489f-897b-4459912d55d3)
+- **#1 File Upload** Upload WAV or other sound media for ASR processing
+- **#2 Microphone Waveform** Waveform for sound detected from microphone
+- **#3 Selected Model** ASR model selected to detect voice
+- **#4 Input Microphone** Dropdown selector for active microphone
+- **#5 Mic Control** Start/stop recording
+- **#7 Loaded File Controls** Controls and detected speech for the current loaded file
+- **#8 Delete WAV** Delete the WAV file and data
+- **#9 Download WAV** Download the speech file from the server
+- **#10 Assign Label** Assign the speech file and label to be used in TTS generation
 
 # Music Generation
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/097a478e-6783-491e-83cb-2cb892b67914)
