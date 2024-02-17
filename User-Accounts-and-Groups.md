@@ -25,21 +25,21 @@ To edit an existing user's details:
 4. Modify the user's group memberships under the **Groups** section if necessary.
 5. Click the **Save** button to apply the changes.
 
-# User Groups
+# User Group Management
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/285836d6-8983-43b1-9561-44e7ccb7263a)
 - **#1 Delete Group** Deletes an existing group
 - **#2 Edit Group** Edit details of a group like name, available models, apps. etc
 - **#3 Add Group** Create a new user group
 
 
-# Editing a group
+## Editing a group
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/1ce99d8b-f2f4-4b37-b9cc-499c0e3dad32)
 
-## Applications
+### Applications
 Application access is controlled on a user group level. If a user is assigned to multiple groups, it will have access to all applications defined in each group.
 
-## Chat Abilities
+### Chat Abilities
 Chat Abilities are also controlled on a user group level. If a user is assigned to multiple groups, it will have access to all chat abilities defined in each group.
 
-## Skills
+### Skills
 Skills are AI models that a user group has access to. Models/skills are selected on an induvial basis. Like application and chat abilities if a user is assigned to multiple groups, it will have access to all the skills defined in each group.
