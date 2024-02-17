@@ -34,6 +34,8 @@ You can delete the last message in a conversation, it's icon is only visible whe
 - **#2 Edit and Regenerate** Allow for you to edit the prompt and send it back to the model for regerenation.
 
 # Conversation Settings
+The conversation settings allow to set the system message, change generations settings, select a microphone, name the conversation and select other options like if function calling is enabled. All of the settings found here can also be set on a Digital Ally level, so they are consistent each time you open a new conversation. See the Digital Ally documentation for a list of all the settings that can be changed.
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/25eca589-a0d9-4079-a79e-39ec7853a072)
 
 # Shortcuts
