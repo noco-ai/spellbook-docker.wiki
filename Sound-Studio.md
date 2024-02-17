@@ -13,7 +13,7 @@ The text to speech UI allows you to experiment directly with TTS model that Spel
 - **#8 Advanced Settings** Update generation voice used for each model
 
 # Speech Recognition
-The ASR UI allow you to test speech recognition models, assign voice samples labels for TTS generation and more. Each user can upload files or make recording with their PC connected microphone.
+The ASR UI allow you to test speech recognition models and assign labels for TTS generation. Each user can upload files or make recording with their PC connected microphone.
 
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/982f9630-83f2-489f-897b-4459912d55d3)
 - **#1 File Upload** Upload WAV or other sound media for ASR processing
@@ -27,4 +27,16 @@ The ASR UI allow you to test speech recognition models, assign voice samples lab
 - **#10 Assign Label** Assign the speech file and label to be used in TTS generation
 
 # Music Generation
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/097a478e-6783-491e-83cb-2cb892b67914)
+
+The music generation UI lets you create sound files from text prompts using Meta's MusicGen models.
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/f65c5b13-a7fb-4257-a4be-3ec2fd5740c5)
+
+- **#1 Music Prompt** Text string describing the music or sound effect you want generated
+- **#2 Selected Model** Dropdown to select what model to use for generation. Models are loaded in Skills Configuration
+- **#3 Advanced Options** Advanced generation options like file length and guidance scale
+- **#4 Current Waveform** Waveform of the currently loaded music file
+- **#5 File Control** Controls playing loaded music file and info about how it was generated.
+- **#6 Delete WAV** Delete the WAV file and data
+- **#7 Download WAV** Download the speech file from the server
+- **#8 Play WAV** Load the wav file and play it
