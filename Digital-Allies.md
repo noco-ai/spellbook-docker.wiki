@@ -1,6 +1,10 @@
 # Digital Allies Selector
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/bea437e4-aec1-49b5-abdb-3c58e4cb1638)
+- **#1 Edit Ally:** Updates settings related to the digital ally.
 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/00c082ec-92e1-46e4-882a-4ebbf646e27b)
+- **#2 Create Ally:** Create a new Digital Ally
+
+- **#3 Chat w/ Ally:** Opens the chat interface for the ally.
 
 # Digital Allies Configuration
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/5fe30ff4-5ace-4e31-ae35-b825c88f56cb)
