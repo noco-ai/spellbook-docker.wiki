@@ -16,6 +16,21 @@ You can interact with the AI assistant with your microphone if one is detected a
 Once 2 seconds of silence is detected or you press the stop button the audio data will be submitted to the server for processing.
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/947c99d8-85f7-453b-af68-01a756b69d6d)
 
+# Regeneration
+Any prompt in the conversation tree can be regenerated, this is useful if a conversation starts to go off the rails and you need to backup a few steps to fix a few prompting mistakes.
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/505c70c3-91cd-4469-8ed4-e6e58a393ae0)
+- **#1 Generation Selector** Selector for viewing other generations in the conversation tree.
+- **#2 Regenerated** Regenerated from any point in the conversation if it starts to go off the rails.
+- **#3 Cancel** Cancels the regeneration and disregards your text edits to the prompt.
+
+# Message Deletion
+You can delete the last message in a conversation, it's icon is only visible when hovering over the last message with your mouse.
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/967d4984-e7f3-4219-959d-31ca4d38713e)
+- **#1 Delete message** Delete the message and it's response from the AI assistant.
+- **#2 Edit and Regenerate** Allow for you to edit the prompt and send it back to the model for regerenation.
+
 # Conversation Settings
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/25eca589-a0d9-4079-a79e-39ec7853a072)
 
@@ -49,17 +64,3 @@ You can also control the number of past messages that are sent to the language m
 
 The Chat Ability and Skill pinning is functionality that allows the user to extend the definitions for routing. When pinning is enabled and a manual route is selected with an emoji, the function calling system will save the definition of the guessed function or knowledge domain to the database. Future similar chat requests will automatically be routed based on these extended definitions, making the function calling features work better with more use and manually selecting routes.  
 
-# Regeneration
-Any prompt in the conversation tree can be regenerated, this is useful if a conversation starts to go off the rails and you need to backup a few steps to fix a few prompting mistakes.
-
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/505c70c3-91cd-4469-8ed4-e6e58a393ae0)
-- **#1 Generation Selector** Selector for viewing other generations in the conversation tree.
-- **#2 Regenerated** Regenerated from any point in the conversation if it starts to go off the rails.
-- **#3 Cancel** Cancels the regeneration and disregards your text edits to the prompt.
-
-# Message Deletion
-You can delete the last message in a conversation, it's icon is only visible when hovering over the last message with your mouse.
-
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/967d4984-e7f3-4219-959d-31ca4d38713e)
-- **#1 Delete message** Delete the message and it's response from the AI assistant.
-- **#2 Edit and Regenerate** Allow for you to edit the prompt and send it back to the model for regerenation.
