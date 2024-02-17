@@ -21,7 +21,7 @@ The ASR UI allow you to test speech recognition models, assign voice samples lab
 - **#3 Selected Model** ASR model selected to detect voice
 - **#4 Input Microphone** Dropdown selector for active microphone
 - **#5 Mic Control** Start/stop recording
-- **#7 Loaded File Controls** Controls and detected speech for the current loaded file
+- **#7 Loaded File Controls** Controls playing currently loaded file and displays detected speech
 - **#8 Delete WAV** Delete the WAV file and data
 - **#9 Download WAV** Download the speech file from the server
 - **#10 Assign Label** Assign the speech file and label to be used in TTS generation
