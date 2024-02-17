@@ -1,9 +1,16 @@
 # Text to Speech
 The text to speech UI lets experiment directly with TTS skills that are running. The UI allows for each user to store generated sound files for later review and download. Uploaded TTS file can also use ASR voice samples for voice generation.
 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/502e3bf2-0265-4f88-8d30-0171b4f19363)
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/05a377f4-a6d2-4485-891d-80d50c6f2bd5)
+
 - **#1 Text Prompt** Text to turn into speech
-- **#1 Text Prompt** Text to turn into speech
+- **#2 Selected Model** Dropdown to select TTS generation model
+- **#3 Current waveform** Waveform of the currently loaded sound file
+- **#4 Current WAV data** Information and controls for currently loaded file
+- **#5 Delete WAV** Delete WAV file from the server
+- **#6 Download WAV** Download WAV file for TTS from server
+- **#7 Load WAV** Load and play the WAV file
+
 
 # Speech Recognition
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/7a31a07a-3e44-43f2-a07c-86426959a6bc)
