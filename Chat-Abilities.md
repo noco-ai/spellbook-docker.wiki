@@ -1,12 +1,12 @@
 # Chat Abilities
-Chat abilities are functions that can be activated while interactive with the AI assistant if they are enabled and configured. The currently implemented abilties interact with loaded AI models and external APIs to bring real time information into the assistant experience.
+Chat abilities are functions that can be activated while interactive with the AI assistant if they are enabled and configured. The currently implemented abilities interact with loaded AI models and external APIs to bring real time information into the assistant experience.
 
 # Bing News
 Uses Bing News API to search for current news stories, will attempt to read and summarize the news articles.
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/2f364ec9-25c8-43e5-bfb2-3d9acbe89a5d)
 
 # Current Weather
-Uses Accurweater API to get the current conditions for a location by name
+Uses Accuweater API to get the current conditions for a location by name
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/3b1f4a58-4cf8-4329-84df-3202482495a2)
 
 # Dynamic Functions
