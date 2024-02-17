@@ -11,6 +11,12 @@ Spell Book support several colors and theme options. These options are stored fo
 ## Scale
 The text scale can be adjust from small to large
 
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/a243aff1-a681-45bd-95d3-ce6b3b44b2f2)
+Largest scale
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/01ee0da0-3475-4902-9895-708c936b8518)
+Smallest scale
+
 ### Menu Type
 - Static
 - Overlay
