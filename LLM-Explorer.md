@@ -41,6 +41,8 @@ The Chat UI in LLM explorer offers an experience similar to the OpenAI chat sand
 - **#4 Exclude Example** Do not pass the input and output example to the model. This is useful for storing validation pairs.
 
 # Completion
+The Completion UI offer a way to interact with LLM models in the rawest form. After each generation you can change whatever you want and rerun 🚀
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/8b96ac30-da66-421a-9283-a18b489e4aa3)
 
 - **#1 Max completion tokens** Max number of completion tokens
