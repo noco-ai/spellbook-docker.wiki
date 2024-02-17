@@ -10,7 +10,7 @@ Spell Book supports user accounts and groups that allow you define separate user
 
 ## Add User
 To create a new user account:
-1. Navigate to the **User Details** section.
+1. Click on the **Add User** button in upper right hand corner.
 2. Fill in the **Username**, **First Name**, **Last Name**, **Email Address**, **Password**, and **Confirm Password** fields.
 3. Set the **Is Admin** toggle if the user should have administrative privileges.
 4. Ensure the **Is Enabled** toggle is set to the on position to enable the user account immediately upon creation.
