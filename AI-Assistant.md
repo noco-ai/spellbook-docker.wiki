@@ -57,7 +57,7 @@ Any prompt in the conversation tree can be regenerated, this is useful if a conv
 - **#2 Regenerated** Regenerated from any point in the conversation if it starts to go off the rails.
 - **#3 Cancel** Cancels the regeneration and disregards your text edits to the prompt.
 
-# Deletion
+# Message Deletion
 You can delete the last message in a conversation, it's icon is only visible when hovering over the last message with your mouse.
 
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/967d4984-e7f3-4219-959d-31ca4d38713e)
