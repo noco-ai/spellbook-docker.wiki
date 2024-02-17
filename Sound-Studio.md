@@ -30,7 +30,7 @@ The ASR UI allow you to test speech recognition models and assign labels for TTS
 
 The music generation UI lets you create sound files from text prompts using Meta's MusicGen models.
 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/f65c5b13-a7fb-4257-a4be-3ec2fd5740c5)
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/c6e9119c-638e-489b-bb9d-62cb217666aa)
 
 - **#1 Music Prompt** Text string describing the music or sound effect you want generated
 - **#2 Selected Model** Dropdown to select what model to use for generation. Models are loaded in Skills Configuration
