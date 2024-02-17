@@ -8,6 +8,16 @@ The AI assistant application leverages large language models like Llama to engag
 - **#4 Saved Conversations** Conversations are saved and can be accessed with the Conversations buttons. Each digital ally stores its own conversation list.
 - **#5 Delete Conversation** Conversation are stored in the database and can be deleted with this button.
 
+# Speech Recognition
+You can interact with the AI assistant with your microphone if one is detected and you have a ASR model like Whisper loaded by Spell Book. The feature is activated by pressing the microphone button next to the prompt input box. 
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/f0efd008-61a3-46b7-8fa7-f964535e985a)
+
+Once 2 seconds of silence is detected or you press the stop button the audio data will be submitted to the server for processing.
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/947c99d8-85f7-453b-af68-01a756b69d6d)
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/45d93ade-547f-4be4-843d-6bd3b4eeeb75)
+
 # Conversation Settings
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/25eca589-a0d9-4079-a79e-39ec7853a072)
 
