@@ -10,7 +10,7 @@ The text to speech UI lets experiment directly with TTS skills that are running.
 - **#5 Delete WAV** Delete WAV file from the server
 - **#6 Download WAV** Download WAV file for TTS from server
 - **#7 Load WAV** Load and play the WAV file
-
+- **#8 Advanced Settings** Update generation voice used for each model
 
 # Speech Recognition
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/7a31a07a-3e44-43f2-a07c-86426959a6bc)
