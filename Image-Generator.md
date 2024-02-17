@@ -1,0 +1,1 @@
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/1a868e82-7ed5-4580-bfcb-e8139ebec193)
