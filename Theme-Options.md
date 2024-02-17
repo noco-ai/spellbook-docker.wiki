@@ -17,7 +17,7 @@ Example of largest text scale
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/01ee0da0-3475-4902-9895-708c936b8518)
 Example of smallest text scale
 
-### Menu Type
+## Menu Type
 - Static
 - Overlay
 - Slim
@@ -26,12 +26,12 @@ Example of smallest text scale
 - Drawer
 - Horizontal
 
-### Menu Color Theme
+## Menu Color Theme
 - Color Scheme
 - Primary Color
 - Transparent
 
-### Color Scheme
+## Color Scheme
 - Light
 - Dim
 - Dark
@@ -45,12 +45,12 @@ Example of Dim Theme w/ Blue Color
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/5b86377a-e52d-41a6-83ff-51489fa7f4fc)
 Example of Dark Theme w/ Teal Color
 
-### Input Style
+## Input Style
 - Outlined
 - Filled
 
-### Ripple Effect
+## Ripple Effect
 Visual effect when elements are clicked on
 
-### Spell Labels
+## Spell Labels
 Displays fantasy names for menu and application and chat ability names
