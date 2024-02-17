@@ -16,8 +16,6 @@ You can interact with the AI assistant with your microphone if one is detected a
 Once 2 seconds of silence is detected or you press the stop button the audio data will be submitted to the server for processing.
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/947c99d8-85f7-453b-af68-01a756b69d6d)
 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/45d93ade-547f-4be4-843d-6bd3b4eeeb75)
-
 # Conversation Settings
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/25eca589-a0d9-4079-a79e-39ec7853a072)
 
