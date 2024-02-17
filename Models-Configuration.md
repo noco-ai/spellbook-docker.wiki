@@ -9,8 +9,7 @@ Skills is another name of AI models running using the Python backend Elemental G
 
 # Server and Model Management
 Each server will display back information like RAM, GPU RAM, HD and other stats that are useful for deciding where to download and run a model. The information about the server can be refreshed with the button in the upper right-hand corner. 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/926706f4-77de-44f0-8f7f-9796508863ba)
-
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/0766a436-9da7-4e73-a3f8-940ff23350b6)
 
 # Running a Model
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/ac4e76eb-52a4-4f86-bf62-b7e856c995d5)
