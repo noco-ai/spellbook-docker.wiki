@@ -1,4 +1,5 @@
 # Online Skills
+Skills is another name of AI models running using the Python backend elemental golem. These skills are mostly local models but can also be wrappers for accessing APIs in OpenAI. The online skills list displays all the models that are running across all the backend servers. It allows any administrator account to stop a skill or change its configuration settings.
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/ad269783-9925-46e1-8f10-363eb47517cb)
 
 # Server and Model Management
