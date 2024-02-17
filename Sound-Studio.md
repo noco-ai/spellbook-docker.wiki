@@ -1,7 +1,9 @@
 # Text to Speech
-The text to speech UI lets experiment directly with TTS skills that are running. The UI allows for each user to store generated sound files for later review and download. Uploaded TTS file can also be used for ASR voice generation.
+The text to speech UI lets experiment directly with TTS skills that are running. The UI allows for each user to store generated sound files for later review and download. Uploaded TTS file can also use ASR voice samples for voice generation.
 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/9f41434f-916c-4d77-b628-2fc23602c257)
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/502e3bf2-0265-4f88-8d30-0171b4f19363)
+- **#1 Text Prompt** Text to turn into speech
+- **#1 Text Prompt** Text to turn into speech
 
 # Speech Recognition
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/7a31a07a-3e44-43f2-a07c-86426959a6bc)
