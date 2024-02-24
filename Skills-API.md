@@ -1,5 +1,4 @@
-# Skills API
-Arcane Bridge provides an API for accessing any running Elemental Golem skills from a single API endpoint. Below are some examples of calls to the API endpoint.
+Spell Book provides an API for accessing any running Elemental Golem skills from a single API endpoint. Below are some examples of calls to the API endpoint.
 
 ### List Online Skills
 
