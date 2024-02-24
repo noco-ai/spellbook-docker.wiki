@@ -17,7 +17,7 @@ The AI assistant integrates large language models such as Llama 2 and Mixtral fo
 - **Speech Recognition and TTS:** Supports voice interactions and can provide vocal responses through xTTS.
 - **Content Regeneration and Editing:** Allows for regenerating or editing conversation turns to correct the dialogue or adjust the flow as needed.
 - **Shortcut and Pinning Functions:** Enables quick access to chat abilities or language models via shortcuts and allows for function or skill pinning for efficient future routing.
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/2739d0d7-68b3-457f-84db-0d61eff74e73)
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/890a1b3e-6ca5-47ce-9296-a5e708389f54)
 
 ## Chat Abilities
 Also known as function calling when this is enabled the UI will attempt to decipher the intent of the user and call a TypeScript class that can preform tasks like image generation and find the real time weather for a city. As for v0.3.0 the abilities include.
@@ -42,7 +42,7 @@ Digital Allies allow for saving different preset configurations for interacting 
 - **Character Card:** Define the personality of the ally of detailed system prompt instructions.
 - **Conversation Tone:** Give the model some input/output example pairs to give some in-context data to guide the model toward responses you are looking for.
 - **Conversation Settings:** Control all the conversation settings that will be defaulted to for new conversations with each ally.
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/bfdcbe81-cd1f-4a8f-955c-589fb40d7f90)
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/6be04454-dc33-4a14-9594-47d5ec14173e)
 
 ## Image Generator
 The image generator provides a simple UI for interacting directly with SD, SDXL and SDXL turbo models. The UI is very simple at this moment with small upgrades planned with each release until it is a more robust solution. Current features are:
@@ -65,8 +65,10 @@ Interact directly with ASR, TTS and music generation models with this app. Curre
 - **Microphone or Upload:** Use your microphone or upload sound files in a wav format.
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/2d3eeec1-0f59-4d58-bb18-a9c71d58a6eb)
 
+## User Management
+Create users and groups with controls on what models, chat abilities and applications each group can access.
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/981d8527-ce03-447a-b13d-649a137d1f17)
+
 ## Application Manager
 The application manager allows administrators to enabled and disable applications and chat abilities for all users. The interface is simple with a description of the application or chat ability and an install/uninstall button. Some applications and chat abilities also have configuration values like API keys or default models to route to.
 
-## User Management
-Create users and groups with controls on what models, chat abilities and applications each group can access.
