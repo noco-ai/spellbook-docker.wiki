@@ -1,12 +1,12 @@
 Spell Book provides an API for accessing any running Elemental Golem skills from a single API endpoint. Below are some examples of calls to the API endpoint.
 
-### List Online Skills
+## List Online Skills
 
 ```bash
 curl http://localhost:3000/api/v1/skill/online
 ```
 
-### Call Golem Skill
+## Call Golem Skill
 
 The skill routing key is present in the GET request and the payload body will vary depending on the skill called. See the Elemental Golem schema/ folder for all validators.
 [Expected JSON bodies](https://github.com/noco-ai/elemental-golem/tree/master/schema)
