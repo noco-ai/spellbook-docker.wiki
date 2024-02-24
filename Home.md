@@ -1,5 +1,5 @@
 # Overview
-Spell Book is a project to create a UI for interacting with different types of AI models, it focuss on LLMs and using them in conjunction with other AI models to create cool applications.
+Spell Book is a project to create a UI for interacting with different types of AI models, it focuses on LLMs and using them in conjunction with other AI models to create cool applications.
 
 ## Installing
 The easiest way to install Spell Book is to follow the directions in the [Spell Book Docker README.md](https://github.com/noco-ai/spellbook-docker).
