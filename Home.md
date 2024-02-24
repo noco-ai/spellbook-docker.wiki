@@ -20,6 +20,18 @@ The AI assistant integrates large language models such as Llama 2 and Mixtral fo
 
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/890a1b3e-6ca5-47ce-9296-a5e708389f54)
 
+## Digital Allies
+Digital Allies allow for saving different preset configurations for interacting with LLMs to customize the chat experience. It's primary features include:
+- **Wake Phrase:** Can switch between allies by using their "wake phrase" at the beginning or end of a chat message, when combined with ASR this allows for switching between allies/conversation quickly.
+- **Ally Voice:** Assign a voice to the ally that the UI with use in conjunction xTTS to vocalize the LLM responses.
+- **Generation Settings:** Set all default generation settings that match the task you are trying to use the ally for.
+- **Image Selection:** Select avatar and background image for chat sessions with each ally. These images can be created with the Image Generation application.
+- **Character Card:** Define the personality of the ally of detailed system prompt instructions.
+- **Conversation Tone:** Give the model some input/output example pairs to give some in-context data to guide the model toward responses you are looking for.
+- **Conversation Settings:** Control all the conversation settings that will be defaulted to for new conversations with each ally.
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/6be04454-dc33-4a14-9594-47d5ec14173e)
+
 ## Chat Abilities
 Also known as function calling when this is enabled the UI will attempt to decipher the intent of the user and call a TypeScript class that can preform tasks like image generation and find the real time weather for a city. As for v0.3.0 the abilities include.
 - **Bing News:** Uses Bing News API to search for current news stories, will attempt to read and summarize the news articles.
@@ -34,18 +46,6 @@ Also known as function calling when this is enabled the UI will attempt to decip
 - **Text to Speech:** The text to speech ability can take a text string as input and output a wav file with a human voice of the input text.
 
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/cab0691f-8a89-4ab7-94ca-abb68b3aac6c)
-
-## Digital Allies
-Digital Allies allow for saving different preset configurations for interacting with LLMs to customize the chat experience. It's primary features include:
-- **Wake Phrase:** Can switch between allies by using their "wake phrase" at the beginning or end of a chat message, when combined with ASR this allows for switching between allies/conversation quickly.
-- **Ally Voice:** Assign a voice to the ally that the UI with use in conjunction xTTS to vocalize the LLM responses.
-- **Generation Settings:** Set all default generation settings that match the task you are trying to use the ally for.
-- **Image Selection:** Select avatar and background image for chat sessions with each ally. These images can be created with the Image Generation application.
-- **Character Card:** Define the personality of the ally of detailed system prompt instructions.
-- **Conversation Tone:** Give the model some input/output example pairs to give some in-context data to guide the model toward responses you are looking for.
-- **Conversation Settings:** Control all the conversation settings that will be defaulted to for new conversations with each ally.
-
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/6be04454-dc33-4a14-9594-47d5ec14173e)
 
 ## Image Generator
 The image generator provides a simple UI for interacting directly with SD, SDXL and SDXL turbo models. The UI is very simple at this moment with small upgrades planned with each release until it is a more robust solution. Current features are:
