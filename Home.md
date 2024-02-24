@@ -17,6 +17,7 @@ The AI assistant integrates large language models such as Llama 2 and Mixtral fo
 - **Speech Recognition and TTS:** Supports voice interactions and can provide vocal responses through xTTS.
 - **Content Regeneration and Editing:** Allows for regenerating or editing conversation turns to correct the dialogue or adjust the flow as needed.
 - **Shortcut and Pinning Functions:** Enables quick access to chat abilities or language models via shortcuts and allows for function or skill pinning for efficient future routing.
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/890a1b3e-6ca5-47ce-9296-a5e708389f54)
 
 ## Chat Abilities
@@ -31,6 +32,7 @@ Also known as function calling when this is enabled the UI will attempt to decip
 - **Music Generator:** This ability uses the MusicGen models from Meta to create music clips up to 30 seconds based off a text prompt.
 - **Telenyx SMS:** The Telenyx SMS and MMS ability allows you to send outgoing SMS and MMS messages using the Telenyx API. This ability requires you have a Telenyx API key and outgoing phone number configured.
 - **Text to Speech:** The text to speech ability can take a text string as input and output a wav file with a human voice of the input text.
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/cab0691f-8a89-4ab7-94ca-abb68b3aac6c)
 
 ## Digital Allies
@@ -49,6 +51,7 @@ The image generator provides a simple UI for interacting directly with SD, SDXL 
 - **Multi Model Generation:** Send the same parameters and prompt to multiple running models giving the ability to compare results side by side.
 - **DallE Support:** Use DallE-2 or DallE-3 with a OpenAI API key if your system can't run SD models locally.
 - **Compel Support:** Uses compel under the hood to allow for prompts longer than 77 tokens.
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/5068a2ec-813b-4c03-951a-27fe0452495f)
 
 ## LLM Explorer
@@ -56,6 +59,7 @@ LLM explorer is a sandbox for testing LLM models for use in agent tasks and othe
 - **Saved Sets:** Save any number of sets in the chat sandbox for testing new models as they come out.
 - **Multi Model Generation:** Test prompt against multiple LLM models to allow for easy comparison of outputs.
 - **Completion Stats:** Outputs stats like tokens per seconds and token total counts to evaluate model speed and cost.
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/e92ad955-d1e9-46e1-980b-5e81462df4c8)
 
 ## Sound Studio
@@ -63,10 +67,12 @@ Interact directly with ASR, TTS and music generation models with this app. Curre
 - **Waveform Rendering:** UI renders the waveform for the files and allows for playback.
 - **Download Files:** Download generated music or TTS files for processing outside the UI.
 - **Microphone or Upload:** Use your microphone or upload sound files in a wav format.
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/2d3eeec1-0f59-4d58-bb18-a9c71d58a6eb)
 
 ## User Management
 Create users and groups with controls on what models, chat abilities and applications each group can access.
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/981d8527-ce03-447a-b13d-649a137d1f17)
 
 ## Application Manager
