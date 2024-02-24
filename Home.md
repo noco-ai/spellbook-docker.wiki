@@ -17,6 +17,7 @@ The AI assistant integrates large language models such as Llama 2 and Mixtral fo
 - **Speech Recognition and TTS:** Supports voice interactions and can provide vocal responses through xTTS.
 - **Content Regeneration and Editing:** Allows for regenerating or editing conversation turns to correct the dialogue or adjust the flow as needed.
 - **Shortcut and Pinning Functions:** Enables quick access to chat abilities or language models via shortcuts and allows for function or skill pinning for efficient future routing.
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/2739d0d7-68b3-457f-84db-0d61eff74e73)
 
 ## Chat Abilities
 Also known as function calling when this is enabled the UI will attempt to decipher the intent of the user and call a TypeScript class that can preform tasks like image generation and find the real time weather for a city. As for v0.3.0 the abilities include.
@@ -30,6 +31,7 @@ Also known as function calling when this is enabled the UI will attempt to decip
 - **Music Generator:** This ability uses the MusicGen models from Meta to create music clips up to 30 seconds based off a text prompt.
 - **Telenyx SMS:** The Telenyx SMS and MMS ability allows you to send outgoing SMS and MMS messages using the Telenyx API. This ability requires you have a Telenyx API key and outgoing phone number configured.
 - **Text to Speech:** The text to speech ability can take a text string as input and output a wav file with a human voice of the input text.
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/cab0691f-8a89-4ab7-94ca-abb68b3aac6c)
 
 ## Digital Allies
 Digital Allies allow for saving different preset configurations for interacting with LLMs to customize the chat experience. It's primary features include:
@@ -40,24 +42,28 @@ Digital Allies allow for saving different preset configurations for interacting 
 - **Character Card:** Define the personality of the ally of detailed system prompt instructions.
 - **Conversation Tone:** Give the model some input/output example pairs to give some in-context data to guide the model toward responses you are looking for.
 - **Conversation Settings:** Control all the conversation settings that will be defaulted to for new conversations with each ally.
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/bfdcbe81-cd1f-4a8f-955c-589fb40d7f90)
 
 ## Image Generator
 The image generator provides a simple UI for interacting directly with SD, SDXL and SDXL turbo models. The UI is very simple at this moment with small upgrades planned with each release until it is a more robust solution. Current features are:
 - **Multi Model Generation:** Send the same parameters and prompt to multiple running models giving the ability to compare results side by side.
 - **DallE Support:** Use DallE-2 or DallE-3 with a OpenAI API key if your system can't run SD models locally.
 - **Compel Support:** Uses compel under the hood to allow for prompts longer than 77 tokens.
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/5068a2ec-813b-4c03-951a-27fe0452495f)
 
 ## LLM Explorer
 LLM explorer is a sandbox for testing LLM models for use in agent tasks and other tests where a rawer for of access to the models is desired. It has two tabs; Chat is useful for prompt engineering prototyping, Completion is useful for testing base models with no output alignment tuning.
 - **Saved Sets:** Save any number of sets in the chat sandbox for testing new models as they come out.
 - **Multi Model Generation:** Test prompt against multiple LLM models to allow for easy comparison of outputs.
 - **Completion Stats:** Outputs stats like tokens per seconds and token total counts to evaluate model speed and cost.
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/e92ad955-d1e9-46e1-980b-5e81462df4c8)
 
 ## Sound Studio
 Interact directly with ASR, TTS and music generation models with this app. Currently Whisper, T5, xTTS and Bark models are supported. This UI is useful for testing ASR voice samples for giving a voice to digital allies.
 - **Waveform Rendering:** UI renders the waveform for the files and allows for playback.
 - **Download Files:** Download generated music or TTS files for processing outside the UI.
 - **Microphone or Upload:** Use your microphone or upload sound files in a wav format.
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/2d3eeec1-0f59-4d58-bb18-a9c71d58a6eb)
 
 ## Application Manager
 The application manager allows administrators to enabled and disable applications and chat abilities for all users. The interface is simple with a description of the application or chat ability and an install/uninstall button. Some applications and chat abilities also have configuration values like API keys or default models to route to.
