@@ -6,6 +6,8 @@ The easiest way to install Spell Book is to follow the directions in the [Spell 
 - **Default Username:** admin
 - **Default Password:** admin
 
+# Features
+
 ## AI Assistant
 The AI assistant integrates large language models such as Llama 2 and Mixtral for engaging in dynamic conversations.
 - **Realtime Code and Markdown Rendering:** Renders code in highlighted blocks that can be easily copied out of the UI.
