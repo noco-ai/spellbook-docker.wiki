@@ -39,4 +39,14 @@ Digital Allies allow for saving different preset configurations for interacting 
 ## Application Manager
 The application manager allows administrators to enabled and disable applications and chat abilities for all users. The interface is simple with a description of the application or chat ability and an install/uninstall button. Some applications and chat abilities also have configuration values like API keys or default models to route to.
 
+## Image Generator
+The image generator provides a simple UI for interacting directly with SD, SDXL and SDXL turbo models. The UI is very simple at this moment with small upgrades planned with each release until it is a more robust solution. Current features are:
+- **Multi Model Generation:** Send the same parameters and prompt to multiple running models giving the ability to compare results side by side.
+- **DallE Support:** Use DallE-2 or DallE-3 with a OpenAI API key if your system can't run SD models locally.
+- **Compel Support:** Uses compel under the hood to allow for prompts longer than 77 tokens.
 
+## LLM Explorer
+LLM explorer is a sandbox for testing LLM models for use in agent tasks and other tests where a rawer for of access to the models is desired. It has two tabs; Chat is useful for prompt engineering prototyping, Completion is useful for testing base models with no output alignment tuning.
+- **Saved Sets:** Save any number of sets in the chat sandbox for testing new models as they come out.
+- **Multi Model Generation:** Test prompt against multiple LLM models to allow for easy comparison of outputs.
+- **Completion Stats:** Outputs stats like tokens per seconds and token total counts to evaluate model speed and cost.
