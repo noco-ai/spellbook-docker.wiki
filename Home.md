@@ -44,6 +44,7 @@ Digital Allies allow for saving different preset configurations for interacting 
 - **Character Card:** Define the personality of the ally of detailed system prompt instructions.
 - **Conversation Tone:** Give the model some input/output example pairs to give some in-context data to guide the model toward responses you are looking for.
 - **Conversation Settings:** Control all the conversation settings that will be defaulted to for new conversations with each ally.
+
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/6be04454-dc33-4a14-9594-47d5ec14173e)
 
 ## Image Generator
