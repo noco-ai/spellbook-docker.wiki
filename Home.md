@@ -5,15 +5,13 @@ Spell Book is a project to create a UI for interacting with different types of A
 
 ## AI Assistant
 The AI assistant integrates large language models such as Llama 2 and Mixtral for engaging in dynamic conversations.
+- **Realtime Code and Markdown rendering:** Renders code in highlighted blocks that can be easily copied out of the UI.
 - **Function Calling and Model Routing:** Can ask questions in chat session that invoke a function. These functions can call a third-party API or AI model to accomplish tasks outside a LLMs abilities, generating music or artwork for example.
 - **Conversation Customization:** Users can modify conversation settings to adjust generation and routing preferences, enhancing personalization.
 - **Conversation Management:** Features include the ability to save, access, and delete conversations, with each digital ally maintaining its own list for better organization.
 - **Speech Recognition and TTS:** Supports voice interactions and can provide vocal responses through xTTS.
 - **Content Regeneration and Editing:** Allows for regenerating or editing conversation turns to correct the dialogue or adjust the flow as needed.
 - **Shortcut and Pinning Functions:** Enables quick access to chat abilities or language models via shortcuts and allows for function or skill pinning for efficient future routing.
-
-## Application Manager
-The application manager allows administrators to enabled and disable applications and chat abilities for all users. The interface is simple with a description of the application or chat ability and an install/uninstall button. Some applications and chat abilities also have configuration values like API keys or default models to route to.
 
 ## Chat Abilities
 Also known as function calling when this is enabled the UI will attempt to decipher the intent of the user and call a TypeScript class that can preform tasks like image generation and find the real time weather for a city. As for v0.3.0 the abilities include.
@@ -38,5 +36,7 @@ Digital Allies allow for saving different preset configurations for interacting 
 - **Conversation Tone:** Give the model some input/output example pairs to give some in-context data to guide the model toward responses you are looking for.
 - **Conversation Settings:** Control all the conversation settings that will be defaulted to for new conversations with each ally.
 
+## Application Manager
+The application manager allows administrators to enabled and disable applications and chat abilities for all users. The interface is simple with a description of the application or chat ability and an install/uninstall button. Some applications and chat abilities also have configuration values like API keys or default models to route to.
 
 
