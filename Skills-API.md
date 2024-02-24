@@ -8,8 +8,8 @@ curl http://localhost:3000/api/v1/skill/online
 
 ### Call Golem Skill
 
-The skill routing key is present in the GET request and the payload body will vary depending on the skill called. See the Elemental Golem schema/ folder for
-all validators.
+The skill routing key is present in the GET request and the payload body will vary depending on the skill called. See the Elemental Golem schema/ folder for all validators.
+[Expected JSON bodies](https://github.com/noco-ai/elemental-golem/tree/master/schema)
 
 ```bash
 curl -X POST "http://localhost:3000/api/v1/skill/execute/llama_v2_chat_7b" \
