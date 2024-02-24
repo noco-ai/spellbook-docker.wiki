@@ -55,14 +55,6 @@ The image generator provides a simple UI for interacting directly with SD, SDXL 
 
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/5068a2ec-813b-4c03-951a-27fe0452495f)
 
-## LLM Explorer
-LLM explorer is a sandbox for testing LLM models for use in agent tasks and other tests where a rawer for of access to the models is desired. It has two tabs; Chat is useful for prompt engineering prototyping, Completion is useful for testing base models with no output alignment tuning.
-- **Saved Sets:** Save any number of sets in the chat sandbox for testing new models as they come out.
-- **Multi Model Generation:** Test prompt against multiple LLM models to allow for easy comparison of outputs.
-- **Completion Stats:** Outputs stats like tokens per seconds and token total counts to evaluate model speed and cost.
-
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/e92ad955-d1e9-46e1-980b-5e81462df4c8)
-
 ## Sound Studio
 Interact directly with ASR, TTS and music generation models with this app. Currently Whisper, T5, xTTS and Bark models are supported. This UI is useful for testing ASR voice samples for giving a voice to digital allies.
 - **Waveform Rendering:** UI renders the waveform for the files and allows for playback.
@@ -70,6 +62,14 @@ Interact directly with ASR, TTS and music generation models with this app. Curre
 - **Microphone or Upload:** Use your microphone or upload sound files in a wav format.
 
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/2d3eeec1-0f59-4d58-bb18-a9c71d58a6eb)
+
+## LLM Explorer
+LLM explorer is a sandbox for testing LLM models for use in agent tasks and other tests where a rawer for of access to the models is desired. It has two tabs; Chat is useful for prompt engineering prototyping, Completion is useful for testing base models with no output alignment tuning.
+- **Saved Sets:** Save any number of sets in the chat sandbox for testing new models as they come out.
+- **Multi Model Generation:** Test prompt against multiple LLM models to allow for easy comparison of outputs.
+- **Completion Stats:** Outputs stats like tokens per seconds and token total counts to evaluate model speed and cost.
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/e92ad955-d1e9-46e1-980b-5e81462df4c8)
 
 ## User Management
 Create users and groups with controls on what models, chat abilities and applications each group can access.
