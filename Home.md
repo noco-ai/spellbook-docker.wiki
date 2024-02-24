@@ -36,9 +36,6 @@ Digital Allies allow for saving different preset configurations for interacting 
 - **Conversation Tone:** Give the model some input/output example pairs to give some in-context data to guide the model toward responses you are looking for.
 - **Conversation Settings:** Control all the conversation settings that will be defaulted to for new conversations with each ally.
 
-## Application Manager
-The application manager allows administrators to enabled and disable applications and chat abilities for all users. The interface is simple with a description of the application or chat ability and an install/uninstall button. Some applications and chat abilities also have configuration values like API keys or default models to route to.
-
 ## Image Generator
 The image generator provides a simple UI for interacting directly with SD, SDXL and SDXL turbo models. The UI is very simple at this moment with small upgrades planned with each release until it is a more robust solution. Current features are:
 - **Multi Model Generation:** Send the same parameters and prompt to multiple running models giving the ability to compare results side by side.
@@ -56,3 +53,9 @@ Interact directly with ASR, TTS and music generation models with this app. Curre
 - **Waveform Rendering:** UI renders the waveform for the files and allows for playback.
 - **Download Files:** Download generated music or TTS files for processing outside the UI.
 - **Microphone or Upload:** Use your microphone or upload sound files in a wav format.
+
+## Application Manager
+The application manager allows administrators to enabled and disable applications and chat abilities for all users. The interface is simple with a description of the application or chat ability and an install/uninstall button. Some applications and chat abilities also have configuration values like API keys or default models to route to.
+
+## User Management
+Create users and groups with controls on what models, chat abilities and applications each group can access.
