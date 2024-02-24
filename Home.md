@@ -5,7 +5,7 @@ Spell Book is a project to create a UI for interacting with different types of A
 
 ## AI Assistant
 The AI assistant integrates large language models such as Llama 2 and Mixtral for engaging in dynamic conversations.
-- **Realtime Code and Markdown rendering:** Renders code in highlighted blocks that can be easily copied out of the UI.
+- **Realtime Code and Markdown Rendering:** Renders code in highlighted blocks that can be easily copied out of the UI.
 - **Function Calling and Model Routing:** Can ask questions in chat session that invoke a function. These functions can call a third-party API or AI model to accomplish tasks outside a LLMs abilities, generating music or artwork for example.
 - **Conversation Customization:** Users can modify conversation settings to adjust generation and routing preferences, enhancing personalization.
 - **Conversation Management:** Features include the ability to save, access, and delete conversations, with each digital ally maintaining its own list for better organization.
@@ -50,3 +50,9 @@ LLM explorer is a sandbox for testing LLM models for use in agent tasks and othe
 - **Saved Sets:** Save any number of sets in the chat sandbox for testing new models as they come out.
 - **Multi Model Generation:** Test prompt against multiple LLM models to allow for easy comparison of outputs.
 - **Completion Stats:** Outputs stats like tokens per seconds and token total counts to evaluate model speed and cost.
+
+## Sound Studio
+Interact directly with ASR, TTS and music generation models with this app. Currently Whisper, T5, xTTS and Bark models are supported. This UI is useful for testing ASR voice samples for giving a voice to digital allies.
+- **Waveform Rendering:** UI renders the waveform for the files and allows for playback.
+- **Download Files:** Download generated music or TTS files for processing outside the UI.
+- **Microphone or Upload:** Use your microphone or upload sound files in a wav format.
