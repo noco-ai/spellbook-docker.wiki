@@ -31,3 +31,25 @@ The Book Library application lets you use LLM models to analyze fiction novel an
 ## Book Locations
 
 ![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/7d4efb71-2711-482f-811b-63db8ce477b4)
+
+- **#1 Delete location:** Deletes the location record from the database
+- **#2 Link Image to Allies:** Allow images to be used as a background image for a Digital Ally
+- **#3 Regenerate Artwork:** Re-generate the artwork for the character
+
+## Q/A & Quiz
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/3dbba09f-e3b1-41b5-8d58-bd3d3b9a8da4)
+
+## Book Summary
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/e42f87f8-5f39-4479-ab9e-bd10c82bfd3a)
+
+## AI Analysis
+
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/0d9d3064-0ceb-4b6c-b245-ba6c70685374)
+
+- **#1 Select/Unselect All Chunks:** Selects or unselects all book chunks for an AI analysis task
+- **#2 Induvial Chunks Select:** Selects or unselects induvial book chunks for an AI analysis task
+- **#3 Run AI Analysis:** Run the AI analysis on the book for the selected tasks/chunks
+
+
