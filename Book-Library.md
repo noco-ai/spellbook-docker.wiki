@@ -10,7 +10,7 @@ The Book Library application lets you use LLM models to analyze fiction novel an
 
 ## Book Viewer
 
-![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/6e4a9fb7-da08-4bd2-b604-77e193b42cb4)
+![image](https://github.com/noco-ai/spellbook-docker/assets/150073152/40071296-8d49-4e11-bb57-c4d6dcd8fad1)
 
 - **#1 Goto previous page:** Go to the previous page in the book
 - **#2 Goto next page:** Goto the next page in the book
