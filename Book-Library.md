@@ -1,4 +1,4 @@
-The Book Library application lets you use LLM models to analyze fiction novel and extract character, location, Q/A pairs, and a summary of the book. The application can also generate artwork for the characters and locations and create a multiple-choice quiz from the extracted Q/A pairs.
+The Book Library application lets you use LLM models to analyze fiction novels and extract characters, locations, Q/A pairs, and summaries from books. The application can also generate artwork for the characters/locations and create a multiple-choice quiz from the extracted Q/A pairs.
 
 ## Book List and Uploader
 
